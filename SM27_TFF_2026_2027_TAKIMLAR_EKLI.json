@@ -1,0 +1,1058 @@
+{
+    "LeagueData": [
+        {
+            "ID": 1,
+            "Name": "Trendyol Süper Lig 2026-2027",
+            "ImageURL": ""
+        },
+        {
+            "ID": 2,
+            "Name": "Trendyol 1. Lig 2026-2027",
+            "ImageURL": ""
+        },
+        {
+            "ID": 3,
+            "Name": "Nesine 2. Lig 2026-2027 - Beyaz Grup",
+            "ImageURL": ""
+        },
+        {
+            "ID": 4,
+            "Name": "Nesine 2. Lig 2026-2027 - Kırmızı Grup",
+            "ImageURL": ""
+        },
+        {
+            "ID": 5,
+            "Name": "Nesine 3. Lig 2026-2027 - 1. Grup",
+            "ImageURL": ""
+        },
+        {
+            "ID": 6,
+            "Name": "Nesine 3. Lig 2026-2027 - 2. Grup",
+            "ImageURL": ""
+        },
+        {
+            "ID": 7,
+            "Name": "Nesine 3. Lig 2026-2027 - 3. Grup",
+            "ImageURL": ""
+        }
+    ],
+    "ClubData": [
+        {
+            "ID": 1,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Amed Sportif Faaliyetler",
+            "ShortName": "AMED",
+            "ImageURL": ""
+        },
+        {
+            "ID": 2,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Arca Çorum FK",
+            "ShortName": "ÇORUM",
+            "ImageURL": ""
+        },
+        {
+            "ID": 3,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Beşiktaş A.Ş.",
+            "ShortName": "BJK",
+            "ImageURL": ""
+        },
+        {
+            "ID": 4,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Çaykur Rizespor A.Ş.",
+            "ShortName": "RİZE",
+            "ImageURL": ""
+        },
+        {
+            "ID": 5,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Corendon Alanyaspor",
+            "ShortName": "ALANYA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 6,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Erzurumspor FK",
+            "ShortName": "ERZURUM",
+            "ImageURL": ""
+        },
+        {
+            "ID": 7,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Eyüpspor",
+            "ShortName": "EYÜP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 8,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Fenerbahçe A.Ş.",
+            "ShortName": "FB",
+            "ImageURL": ""
+        },
+        {
+            "ID": 9,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Galatasaray A.Ş.",
+            "ShortName": "GS",
+            "ImageURL": ""
+        },
+        {
+            "ID": 10,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Gaziantep Futbol Kulübü A.Ş.",
+            "ShortName": "GAZİANTEP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 11,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Gençlerbirliği",
+            "ShortName": "GB",
+            "ImageURL": ""
+        },
+        {
+            "ID": 12,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Göztepe A.Ş.",
+            "ShortName": "GÖZTEPE",
+            "ImageURL": ""
+        },
+        {
+            "ID": 13,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "İstanbul Başakşehir FK",
+            "ShortName": "BAŞAKŞEHİR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 14,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Kasımpaşa A.Ş.",
+            "ShortName": "KASIMPAŞA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 15,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Kocaelispor",
+            "ShortName": "KOCAELİ",
+            "ImageURL": ""
+        },
+        {
+            "ID": 16,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Samsunspor A.Ş.",
+            "ShortName": "SAMSUN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 17,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Trabzonspor A.Ş.",
+            "ShortName": "TS",
+            "ImageURL": ""
+        },
+        {
+            "ID": 18,
+            "LeagueID": 1,
+            "Group": "Süper Lig",
+            "Name": "Tümosan Konyaspor",
+            "ShortName": "KONYA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 19,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Alagöz Holding Iğdır FK",
+            "ShortName": "IĞDIR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 20,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Antalyaspor A.Ş.",
+            "ShortName": "ANTALYA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 21,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Bandırma Spor",
+            "ShortName": "BANDIRMA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 22,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Batman Petrol Spor A.Ş.",
+            "ShortName": "BATMAN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 23,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Bodrum FK",
+            "ShortName": "BODRUM",
+            "ImageURL": ""
+        },
+        {
+            "ID": 24,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Boluspor",
+            "ShortName": "BOLU",
+            "ImageURL": ""
+        },
+        {
+            "ID": 25,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Bursaspor",
+            "ShortName": "BURSA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 26,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Ekenler Beton Sivasspor",
+            "ShortName": "SİVAS",
+            "ImageURL": ""
+        },
+        {
+            "ID": 27,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Eminevim Ümraniyespor",
+            "ShortName": "ÜMRANİYE",
+            "ImageURL": ""
+        },
+        {
+            "ID": 28,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "İstanbulspor A.Ş.",
+            "ShortName": "İSTANBUL",
+            "ImageURL": ""
+        },
+        {
+            "ID": 29,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Keçtaş Ankara Keçiörengücü",
+            "ShortName": "KEÇİÖREN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 30,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Manisa Futbol Kulübü",
+            "ShortName": "MANİSA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 31,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Mardin 1969 Spor",
+            "ShortName": "MARDİN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 32,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Metro Holding Kayserispor",
+            "ShortName": "KAYSERİ",
+            "ImageURL": ""
+        },
+        {
+            "ID": 33,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Mısırlı.com.tr Fatih Karagümrük A.Ş.",
+            "ShortName": "KARAGÜMRÜK",
+            "ImageURL": ""
+        },
+        {
+            "ID": 34,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Muğlaspor Kulübü",
+            "ShortName": "MUĞLA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 35,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Orfa Yapı Pendikspor Futbol A.Ş.",
+            "ShortName": "PENDİK",
+            "ImageURL": ""
+        },
+        {
+            "ID": 36,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "SMS Grup Sarıyer",
+            "ShortName": "SARIYER",
+            "ImageURL": ""
+        },
+        {
+            "ID": 37,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Turka Esenler Erokspor",
+            "ShortName": "EROKSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 38,
+            "LeagueID": 2,
+            "Group": "1. Lig",
+            "Name": "Artı Değer Van Spor Futbol Kulübü",
+            "ShortName": "VAN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 39,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Seza Çimento Elazığspor",
+            "ShortName": "SEZA ÇIMENTO",
+            "ImageURL": ""
+        },
+        {
+            "ID": 40,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Muş Spor Kulübü",
+            "ShortName": "MUŞ",
+            "ImageURL": ""
+        },
+        {
+            "ID": 41,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Aliağa Futbol A.Ş.",
+            "ShortName": "ALIAĞA A.Ş.",
+            "ImageURL": ""
+        },
+        {
+            "ID": 42,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Kızılkaya Tarım Şanlıurfaspor",
+            "ShortName": "KIZILKAYA TARIM",
+            "ImageURL": ""
+        },
+        {
+            "ID": 43,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Güzide Gebze Spor Kulübü",
+            "ShortName": "GÜZIDE GEBZE",
+            "ImageURL": ""
+        },
+        {
+            "ID": 44,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "İnegöl Kafkas Spor Kulübü",
+            "ShortName": "İNEGÖL KAFKAS",
+            "ImageURL": ""
+        },
+        {
+            "ID": 45,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Çorlu Spor 1947",
+            "ShortName": "ÇORLU 1947",
+            "ImageURL": ""
+        },
+        {
+            "ID": 46,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Efor Çay Erbaaspor",
+            "ShortName": "EFOR ÇAY",
+            "ImageURL": ""
+        },
+        {
+            "ID": 47,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Sebat Spor Kulübü",
+            "ShortName": "SEBAT",
+            "ImageURL": ""
+        },
+        {
+            "ID": 48,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "68 Aksaray Belediye Spor",
+            "ShortName": "68 AKSARAY",
+            "ImageURL": ""
+        },
+        {
+            "ID": 49,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Ankaraspor",
+            "ShortName": "ANKARASPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 50,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "ISBAŞ Isparta 32 Spor Kulübü",
+            "ShortName": "ISBAŞ ISPARTA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 51,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Menemen Futbol Kulübü",
+            "ShortName": "MENEMEN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 52,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Somaspor",
+            "ShortName": "SOMASPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 53,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "GMG Kastamonuspor",
+            "ShortName": "GMG KASTAMONUSPO",
+            "ImageURL": ""
+        },
+        {
+            "ID": 54,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Arkent Arnavutköy Belediyesi Futbol SK",
+            "ShortName": "ARKENT ARNAVUTKÖ",
+            "ImageURL": ""
+        },
+        {
+            "ID": 55,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Hatayspor",
+            "ShortName": "HATAYSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 56,
+            "LeagueID": 3,
+            "Group": "Beyaz Grup",
+            "Name": "Adana Demirspor A.Ş.",
+            "ShortName": "ADANA DEMIRSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 57,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "52 Orduspor FK",
+            "ShortName": "52 ORDUSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 58,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Beyoğlu Yeni Çarşı Spor Faaliyetleri A.Ş.",
+            "ShortName": "BEYOĞLU YENI",
+            "ImageURL": ""
+        },
+        {
+            "ID": 59,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Erzincan Futbol Yatırımları A.Ş.",
+            "ShortName": "ERZINCAN YATIRIM",
+            "ImageURL": ""
+        },
+        {
+            "ID": 60,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Sakaryaspor A.Ş.",
+            "ShortName": "SAKARYASPOR A.Ş.",
+            "ImageURL": ""
+        },
+        {
+            "ID": 61,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Ankara Demirspor",
+            "ShortName": "ANKARA DEMIRSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 62,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Akedaş Kahramanmaraş İstiklal Spor",
+            "ShortName": "AKEDAŞ KAHRAMANM",
+            "ImageURL": ""
+        },
+        {
+            "ID": 63,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Kütahyaspor Futbol Spor Kulübü",
+            "ShortName": "KÜTAHYASPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 64,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Adana 01 Futbol Kulübü SK",
+            "ShortName": "ADANA 01",
+            "ImageURL": ""
+        },
+        {
+            "ID": 65,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "KCT 1461 Trabzon FK",
+            "ShortName": "KCT 1461",
+            "ImageURL": ""
+        },
+        {
+            "ID": 66,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Karacabey Belediye Spor A.Ş.",
+            "ShortName": "KARACABEY A.Ş.",
+            "ImageURL": ""
+        },
+        {
+            "ID": 67,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "12 Bingöl Spor",
+            "ShortName": "12 BINGÖL",
+            "ImageURL": ""
+        },
+        {
+            "ID": 68,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Fethiyespor",
+            "ShortName": "FETHIYESPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 69,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Kırklarelispor",
+            "ShortName": "KIRKLARELISPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 70,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "MKE Ankaragücü",
+            "ShortName": "MKE ANKARAGÜCÜ",
+            "ImageURL": ""
+        },
+        {
+            "ID": 71,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Serik Spor Futbol A.Ş.",
+            "ShortName": "SERIK A.Ş.",
+            "ImageURL": ""
+        },
+        {
+            "ID": 72,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Sultan Su İnegölspor",
+            "ShortName": "SULTAN SU",
+            "ImageURL": ""
+        },
+        {
+            "ID": 73,
+            "LeagueID": 4,
+            "Group": "Kırmızı Grup",
+            "Name": "Ekinciler İskenderunspor A.Ş.",
+            "ShortName": "EKINCILER İSKEND",
+            "ImageURL": ""
+        },
+        {
+            "ID": 74,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Amasyaspor",
+            "ShortName": "AMASYASPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 75,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Beykoz Anadoluspor",
+            "ShortName": "BEYKOZ ANADOLUSP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 76,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Beykoz İshaklıspor",
+            "ShortName": "BEYKOZ İSHAKLISP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 77,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Bulvarspor",
+            "ShortName": "BULVARSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 78,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Düzcespor",
+            "ShortName": "DÜZCESPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 79,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Fatsa Belediyespor",
+            "ShortName": "FATSA BELEDIYESP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 80,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Galataspor",
+            "ShortName": "GALATASPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 81,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Gölcükspor",
+            "ShortName": "GÖLCÜKSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 82,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "İnkılap Futbol",
+            "ShortName": "İNKILAP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 83,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Karabük İdmanyurdu",
+            "ShortName": "KARABÜK İDMANYUR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 84,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Karadeniz Ereğli Belediyespor",
+            "ShortName": "KARADENIZ EREĞLI",
+            "ImageURL": ""
+        },
+        {
+            "ID": 85,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Küçükçekmece Sinopspor",
+            "ShortName": "KÜÇÜKÇEKMECE SIN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 86,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Orduspor 1967",
+            "ShortName": "ORDUSPOR 1967",
+            "ImageURL": ""
+        },
+        {
+            "ID": 87,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Pazarspor",
+            "ShortName": "PAZARSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 88,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Silivrispor",
+            "ShortName": "SILIVRISPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 89,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Tokat Belediyespor",
+            "ShortName": "TOKAT BELEDIYESP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 90,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Yalova FK 77",
+            "ShortName": "YALOVA 77",
+            "ImageURL": ""
+        },
+        {
+            "ID": 91,
+            "LeagueID": 5,
+            "Group": "1. Grup",
+            "Name": "Zonguldakspor",
+            "ShortName": "ZONGULDAKSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 92,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "1922 Akşehirspor",
+            "ShortName": "1922 AKŞEHIRSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 93,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Alanya 1221 Futbol",
+            "ShortName": "ALANYA 1221",
+            "ImageURL": ""
+        },
+        {
+            "ID": 94,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Altay",
+            "ShortName": "ALTAY",
+            "ImageURL": ""
+        },
+        {
+            "ID": 95,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Ayvalıkgücü Belediyespor",
+            "ShortName": "AYVALIKGÜCÜ BELE",
+            "ImageURL": ""
+        },
+        {
+            "ID": 96,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Balıkesirspor",
+            "ShortName": "BALIKESIRSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 97,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Bigaspor",
+            "ShortName": "BIGASPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 98,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Bucaspor 1928",
+            "ShortName": "BUCASPOR 1928",
+            "ImageURL": ""
+        },
+        {
+            "ID": 99,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Bursa Nilüfer Futbol",
+            "ShortName": "BURSA NILÜFER",
+            "ImageURL": ""
+        },
+        {
+            "ID": 100,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Bursa Yıldırımspor",
+            "ShortName": "BURSA YILDIRIMSP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 101,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Denizli İdmanyurdu 1959",
+            "ShortName": "DENIZLI İDMANYUR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 102,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Eskişehir Anadoluspor",
+            "ShortName": "ESKIŞEHIR ANADOL",
+            "ImageURL": ""
+        },
+        {
+            "ID": 103,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Eskişehirspor",
+            "ShortName": "ESKIŞEHIRSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 104,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Etimesgutspor",
+            "ShortName": "ETIMESGUTSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 105,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Karşıyaka",
+            "ShortName": "KARŞIYAKA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 106,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Kepezspor",
+            "ShortName": "KEPEZSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 107,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Söke 1970",
+            "ShortName": "SÖKE 1970",
+            "ImageURL": ""
+        },
+        {
+            "ID": 108,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Tire 2021 Futbol",
+            "ShortName": "TIRE 2021",
+            "ImageURL": ""
+        },
+        {
+            "ID": 109,
+            "LeagueID": 6,
+            "Group": "2. Grup",
+            "Name": "Uşakspor",
+            "ShortName": "UŞAKSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 110,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Adanaspor",
+            "ShortName": "ADANASPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 111,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Ağrı 1970",
+            "ShortName": "AĞRI 1970",
+            "ImageURL": ""
+        },
+        {
+            "ID": 112,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Bitlis 1916 Futbol",
+            "ShortName": "BITLIS 1916",
+            "ImageURL": ""
+        },
+        {
+            "ID": 113,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Diyarbekirspor",
+            "ShortName": "DIYARBEKIRSPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 114,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Erciyes 38 Futbol",
+            "ShortName": "ERCIYES 38",
+            "ImageURL": ""
+        },
+        {
+            "ID": 115,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Karaköprü Belediyespor",
+            "ShortName": "KARAKÖPRÜ BELEDI",
+            "ImageURL": ""
+        },
+        {
+            "ID": 116,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Karaman FK",
+            "ShortName": "KARAMAN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 117,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Kırıkkale FK",
+            "ShortName": "KIRIKKALE",
+            "ImageURL": ""
+        },
+        {
+            "ID": 118,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Kırşehir Futbol",
+            "ShortName": "KIRŞEHIR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 119,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Malatya Yeşilyurtspor",
+            "ShortName": "MALATYA YEŞILYUR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 120,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Mazıdağı Fosfatspor",
+            "ShortName": "MAZIDAĞI FOSFATS",
+            "ImageURL": ""
+        },
+        {
+            "ID": 121,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Niğde Belediyespor",
+            "ShortName": "NIĞDE BELEDIYESP",
+            "ImageURL": ""
+        },
+        {
+            "ID": 122,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Osmaniyespor",
+            "ShortName": "OSMANIYESPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 123,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Silifke Belediyespor",
+            "ShortName": "SILIFKE BELEDIYE",
+            "ImageURL": ""
+        },
+        {
+            "ID": 124,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Yaz Sigorta Adaletgücüspor",
+            "ShortName": "YAZ SIGORTA",
+            "ImageURL": ""
+        },
+        {
+            "ID": 125,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Yeni Malatyaspor",
+            "ShortName": "YENI MALATYASPOR",
+            "ImageURL": ""
+        },
+        {
+            "ID": 126,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Yeni Mersin İdmanyurdu",
+            "ShortName": "YENI MERSIN",
+            "ImageURL": ""
+        },
+        {
+            "ID": 127,
+            "LeagueID": 7,
+            "Group": "3. Grup",
+            "Name": "Yozgat Belediyesi Bozokspor",
+            "ShortName": "YOZGAT BELEDIYES",
+            "ImageURL": ""
+        }
+    ],
+    "PlayerData": []
+}
